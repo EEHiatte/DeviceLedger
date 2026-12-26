@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DeviceLedger.Api/DeviceLedger.Api.csproj" />
+    <Project Path="src/DeviceLedger.Core/DeviceLedger.Core.csproj" />
+    <Project Path="src/DeviceLedger.Operator/DeviceLedger.Operator.csproj" />
+    <Project Path="src/DeviceLedger.Simulator/DeviceLedger.Simulator.csproj" />
+    <Project Path="src/DeviceLedger.Storage/DeviceLedger.Storage.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DeviceLedger.Tests/DeviceLedger.Tests.csproj" />
+  </Folder>
+</Solution>
